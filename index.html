@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Pixel Art Maker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>PIXEL <span class="neon-text">CRAFT</span></h1>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label>Color: </label>
+                <input type="color" id="colorPicker" value="#00f0ff">
+            </div>
+            
+            <div class="control-group">
+                <label>Size: </label>
+                <select id="gridSize">
+                    <option value="8">8 x 8</option>
+                    <option value="16" selected>16 x 16</option>
+                    <option value="32">32 x 32</option>
+                </select>
+            </div>
+
+            <button id="btnDraw" class="active">Draw</button>
+            <button id="btnErase">Erase</button>
+            <button id="btnClear">Clear</button>
+            <button id="btnDownload" class="download-btn">Download PNG</button>
+        </div>
+
+        <div id="canvas-container">
+            <div id="pixelCanvas"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
